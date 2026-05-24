@@ -1,0 +1,206 @@
+{
+  "business_name": "MAXG Enterprise",
+  "description": "MAXG Enterprise is a South African technology company that builds AI systems, high-performance websites, scalable databases, and Fourth Industrial Revolution (4IR) digital solutions for businesses of all sizes. Our mission is to give every business — from startups to enterprises — an unassailable strategic advantage through intelligent, scalable technology. We believe every business starts as a Pawn and has the power to become a King.",
+  "tagline": "Rise. Rule. Legacy. From Pawn to Power. Command Tomorrow.",
+  "location": "South Africa",
+  "serving": "Local and international clients",
+  "founded": "2024",
+
+  "faqs": [
+    {
+      "question": "What does MAXG Enterprise do?",
+      "answer": "MAXG Enterprise builds AI systems, high-performance websites, scalable databases, and 4IR digital transformation solutions for businesses of all sizes across South Africa and internationally."
+    },
+    {
+      "question": "Where is MAXG Enterprise located?",
+      "answer": "MAXG Enterprise is based in South Africa and serves both local and international clients."
+    },
+    {
+      "question": "How do I get started with MAXG Enterprise?",
+      "answer": "You can book a free 30-minute live demo session with our engineers, or send us a message via our contact page. We respond within 24 hours with a tailored strategy for your business."
+    },
+    {
+      "question": "Do you offer free consultations?",
+      "answer": "Yes. We offer a free 30-minute live demo and scoping session where our engineers walk you through real AI integrations, database design, and web systems. No pressure, no obligation, and you receive a custom proposal within 24 hours."
+    },
+    {
+      "question": "How long does a project take to complete?",
+      "answer": "A standard business website takes 1 to 3 weeks. A full AI integration or enterprise platform typically takes 4 to 12 weeks. We provide a detailed project timeline during your free consultation."
+    },
+    {
+      "question": "Can you work with my existing website or system?",
+      "answer": "Absolutely. We specialise in integrating AI and modern technology into existing platforms without requiring you to rebuild from scratch. We assess your current setup and propose the most efficient upgrade path."
+    },
+    {
+      "question": "What technologies do you use?",
+      "answer": "We use React, Next.js, Astro, Node.js, Python, PostgreSQL, MongoDB, Redis, Supabase, Docker, the Claude API, OpenAI GPT, TensorFlow, AWS, Google Cloud, and more depending on the project requirements."
+    },
+    {
+      "question": "Do you offer ongoing support after the project is done?",
+      "answer": "Yes. The Pawn plan includes 1 month of support, the Knight plan includes 3 months of priority support, and the King plan includes 12 months of dedicated support. Extended support packages are available beyond the initial period."
+    },
+    {
+      "question": "What is the Fourth Industrial Revolution (4IR)?",
+      "answer": "The 4IR is the fusion of physical, digital, and biological systems through technologies like AI, IoT, cloud computing, robotics, and big data. MAXG Enterprise helps businesses prepare for and lead in this new era of technology."
+    },
+    {
+      "question": "Can you build a custom AI chatbot for my business?",
+      "answer": "Yes. We build custom AI chatbots powered by large language models like Claude and GPT, trained on your specific business knowledge base, products, and customer needs."
+    },
+    {
+      "question": "Are your websites mobile-friendly?",
+      "answer": "Yes. Every website we build is fully mobile-responsive, optimised for all screen sizes, and includes a mobile hamburger navigation menu. Mobile performance is a standard part of every project."
+    },
+    {
+      "question": "Can I upgrade my plan later?",
+      "answer": "Yes. We design all our systems to be scalable from day one. Upgrading from Pawn to Knight or Knight to King is seamless and non-disruptive to your business."
+    },
+    {
+      "question": "How does annual billing work?",
+      "answer": "Choosing annual billing gives you a 20% discount on all paid plans. The Pawn plan drops from R4,999 to R3,999 per month and the Knight plan drops from R12,999 to R10,399 per month."
+    },
+    {
+      "question": "Is my business data safe with MAXG Enterprise?",
+      "answer": "Yes. We implement enterprise-grade security practices across all systems we build and manage. We never share client data with third parties."
+    },
+    {
+      "question": "Do you build e-commerce websites?",
+      "answer": "Yes. We build full e-commerce platforms with product management, payment integration including Stripe and PayFast, inventory tracking, and order management systems."
+    },
+    {
+      "question": "Can you host my website?",
+      "answer": "Yes. We set up and configure hosting on Vercel, Netlify, Cloudflare, or cloud providers like AWS and Google Cloud depending on your performance and budget requirements."
+    },
+    {
+      "question": "What industries do you serve?",
+      "answer": "We serve all industries including retail, finance, healthcare, logistics, manufacturing, hospitality, real estate, education, and government. Every solution is tailored to your specific industry."
+    },
+    {
+      "question": "Do you offer white-label solutions?",
+      "answer": "Yes. The King enterprise plan includes white-label solutions, allowing agencies and resellers to offer MAXG-built systems under their own brand."
+    },
+    {
+      "question": "What is the difference between the three plans?",
+      "answer": "The Pawn plan at R4,999 per month is for startups needing a professional website with basic AI and database setup. The Knight plan at R12,999 per month is for growing businesses that need a dynamic platform, custom AI assistant, and automation. The King plan is custom-priced for enterprises needing a full digital ecosystem with AI model training, IoT integration, and a 12-month SLA."
+    },
+    {
+      "question": "How do I contact MAXG Enterprise?",
+      "answer": "You can email us at maxgenterprise@gmail.com, call us at +27 000 000 0000, or fill in the contact form on our website. We respond within 24 hours, Monday to Friday from 8AM to 6PM South African Standard Time."
+    }
+  ],
+
+  "services": [
+    {
+      "name": "AI Development and Integration",
+      "description": "We build and embed cutting-edge AI models directly into your business workflows. This includes custom LLM-powered chatbots, predictive analytics engines, document processing pipelines, natural language processing, recommendation systems, computer vision, and full machine learning pipelines. We work with Claude, GPT, TensorFlow, and custom model training tailored to your business data.",
+      "price": "Included in Knight and King plans. Standalone AI projects from R8,000."
+    },
+    {
+      "name": "Web Development",
+      "description": "We engineer high-performance websites and full-stack web platforms using React, Next.js, Astro, and Node.js. Every site is mobile-responsive, SEO-optimised, and built to score 95 or higher on Lighthouse performance audits. We deliver business websites, e-commerce platforms, admin dashboards, booking systems, and enterprise portals.",
+      "price": "Pawn plan from R4,999 per month for a 5-page site. Knight plan from R12,999 per month for a 15-page dynamic platform. Enterprise projects from R15,000."
+    },
+    {
+      "name": "Database Architecture and Management",
+      "description": "We design and manage robust, scalable database systems using PostgreSQL, MongoDB, Redis, and Supabase. Our services cover schema design, query optimisation, cloud migrations with zero downtime, real-time data synchronisation, REST and GraphQL API layers, and enterprise-grade security hardening.",
+      "price": "Included in all plans. Standalone database architecture projects from R6,000."
+    },
+    {
+      "name": "4IR Digital Transformation",
+      "description": "We guide businesses through the Fourth Industrial Revolution by integrating IoT systems, smart automation, edge computing, cloud infrastructure, real-time analytics dashboards, digital twin design, and complete digital ecosystem architecture. We assess your current operations and build a transformation roadmap tailored to your industry.",
+      "price": "Available in the King enterprise plan. Standalone 4IR transformation projects quoted on scope."
+    },
+    {
+      "name": "Free Live Demo Session",
+      "description": "A free 30-minute live session with MAXG engineers showing real AI integrations, database designs, and web systems tailored to your industry. No slideshows, no fluff — real working technology demonstrated live. You receive a custom written proposal within 24 hours of the session.",
+      "price": "Free. No commitment required. Book directly on our Demo page."
+    }
+  ],
+
+  "plans": [
+    {
+      "name": "Pawn",
+      "tagline": "Start your rise",
+      "target": "Startups and small businesses",
+      "price_monthly": "R4,999 per month",
+      "price_annual": "R3,999 per month billed annually",
+      "support": "1 month included",
+      "features": [
+        "5-page business website",
+        "Basic AI chatbot integration",
+        "SQLite and basic database setup",
+        "1 month of support",
+        "Mobile responsive design",
+        "SEO foundation"
+      ]
+    },
+    {
+      "name": "Knight",
+      "tagline": "Move differently",
+      "target": "Growing businesses ready to scale with AI and automation",
+      "price_monthly": "R12,999 per month",
+      "price_annual": "R10,399 per month billed annually",
+      "support": "3 months priority support included",
+      "popular": true,
+      "features": [
+        "15-page dynamic website",
+        "Custom AI assistant powered by Claude or GPT",
+        "PostgreSQL database with REST API architecture",
+        "3 months of priority support",
+        "Analytics dashboard",
+        "Admin CMS panel",
+        "Social media automation"
+      ]
+    },
+    {
+      "name": "King",
+      "tagline": "Rule everything",
+      "target": "Enterprises and large organisations",
+      "price_monthly": "Custom — contact for a quote",
+      "price_annual": "Custom — contact for a quote",
+      "support": "12 months of dedicated support included",
+      "features": [
+        "Full enterprise platform build",
+        "Bespoke AI model training on your business data",
+        "Multi-database architecture with auto-scaling",
+        "12 months of dedicated support",
+        "IoT and 4IR system integration",
+        "Real-time analytics suite",
+        "White-label solutions for resellers",
+        "SLA guarantee"
+      ]
+    }
+  ],
+
+  "contact": {
+    "phone": "+27 65 057 6778",
+    "email": "maxgenterprise@gmail.com",
+    "address": "South Africa",
+    "hours": "Monday to Friday, 8AM to 6PM South African Standard Time",
+    "response_time": "Within 24 hours"
+  },
+
+  "pages": [
+    {
+      "title": "Home",
+      "content": "The Home page introduces MAXG Enterprise with an animated hero section, a services overview showing all four core offerings, a client testimonials carousel, and a call to action to try the free AI demo or contact the team."
+    },
+    {
+      "title": "Services",
+      "content": "The Services page provides a full breakdown of all four core services: AI Development and Integration, Web Development, Database Architecture, and 4IR Digital Transformation. Each service card is expandable to show a skill proficiency breakdown."
+    },
+    {
+      "title": "Pricing",
+      "content": "The Pricing page shows three plans — Pawn at R4,999 per month, Knight at R12,999 per month, and King at a custom enterprise price. A toggle switches between monthly and annual billing, with annual billing saving 20%. A custom consultation option is also available."
+    },
+    {
+      "title": "Demo",
+      "content": "The Demo page features ARIA, the MAXG AI assistant, and a live session booking system. Visitors can chat with ARIA about services and pricing, and book a free 30-minute demo slot directly with the MAXG engineering team."
+    },
+    {
+      "title": "Contact",
+      "content": "The Contact page has a secure form collecting name, email, company, service needed, and a message. Messages are sent directly to the MAXG team at maxgenterprise@gmail.com. The team responds within 24 hours."
+    }
+  ]
+}
+
